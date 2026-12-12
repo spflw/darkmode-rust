@@ -317,7 +317,7 @@ dependencies = [
 
 [[package]]
 name = "darkmoderust"
-version = "0.1.5"
+version = "1.0.0"
 dependencies = [
  "freehand-native",
  "libc",
@@ -420,7 +420,7 @@ dependencies = [
 
 [[package]]
 name = "freehand-native"
-version = "0.1.5"
+version = "1.0.0"
 dependencies = [
  "anyhow",
  "base64",
