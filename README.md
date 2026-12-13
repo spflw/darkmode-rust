@@ -12,11 +12,11 @@ Apple Silicon (macOS 11+) or x86_64 Linux (glibc 2.39+). To install, you need
 curl and Python 3.9+; the installed CLI does not need system Python.
 
 ```sh
-curl -q -fsS --proto '=https' --tlsv1.2 'https://raw.githubusercontent.com/spflw/darkmode-rust/afda2dc61f4d3d313d856e0d9f30a838ebabac89/install.sh' | sh
+curl -fsSL https://raw.githubusercontent.com/spflw/darkmode-rust/main/install.sh | sh
 ```
 
-This runs the [pinned installer](https://github.com/spflw/darkmode-rust/blob/afda2dc61f4d3d313d856e0d9f30a838ebabac89/install.sh) directly. A saved copy can be verified
-against SHA-256 `eb9b1102c8bf2dc5557f97fbc3ac5e506bc818a0e402c2d8c3d6413431a0d423` and used to uninstall.
+The command follows `main`. For manual verification, use the
+[pinned installer](https://github.com/spflw/darkmode-rust/blob/afda2dc61f4d3d313d856e0d9f30a838ebabac89/install.sh) (SHA-256: `eb9b1102c8bf2dc5557f97fbc3ac5e506bc818a0e402c2d8c3d6413431a0d423`).
 
 Rerun the same command to update darkmode-rust. It installs the latest stable standalone
 executable and its verified license/notices without changing other tools, shell settings,
